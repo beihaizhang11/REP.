@@ -1,0 +1,6 @@
+{
+ "name":"REP.", "appid":"__UNI__75A8E00", "description":"本地力量训练记录器",
+ "versionName":"0.3.0","versionCode":"30","transformPx":false,"uniStatistics":{"enable":false},
+ "mp-weixin":{"appid":"wx4433cf161baf8f76","setting":{"es6":true,"minified":true,"postcss":true,"minifyWXML":true},"usingComponents":true},
+ "h5":{"router":{"mode":"hash"}}
+}

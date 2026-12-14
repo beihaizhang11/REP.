@@ -1,0 +1,4 @@
+{
+  "pages":[{"path":"pages/index","style":{"navigationStyle":"custom","disableScroll":true}}],
+  "globalStyle":{"navigationBarTextStyle":"white","navigationBarTitleText":"REP.","backgroundColor":"#0c0e10"}
+}
